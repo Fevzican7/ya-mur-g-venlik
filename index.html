@@ -1,378 +1,590 @@
 <!DOCTYPE html>
-<html lang="tr" data-theme="dark">
+<html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yağmur Güvenlik Teknolojileri - Ankara</title>
-    <link rel="icon" type="image/png" href="images/vitrin-kapak.png">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Yağmur Güvenlik Teknolojileri | Ankara Kamera, Alarm ve Diyafon Sistemleri</title>
+  <meta name="description" content="Ankara'da 15 yılı aşkın tecrübe: güvenlik kamerası, hırsız alarmı, görüntülü diyafon, yangın alarm, network altyapı ve ses sistemleri. Ücretsiz keşif için hemen arayın: 0532 230 61 22.">
+  <meta name="theme-color" content="#0a0c10">
+  <link rel="canonical" href="https://yagmur-guvenlik.vercel.app/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Yağmur Güvenlik Teknolojileri | Ankara">
+  <meta property="og:description" content="Kamera, alarm, diyafon, yangın ve network sistemleri. Ücretsiz keşif, aynı gün dönüş.">
+  <meta property="og:image" content="https://yagmur-guvenlik.vercel.app/assets/img/og-image.jpg">
+  <meta property="og:url" content="https://yagmur-guvenlik.vercel.app/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/img/logo-48.png">
+  <link rel="apple-touch-icon" href="assets/img/logo-180.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preload" as="image" href="assets/img/hero.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Yağmur Güvenlik Teknolojileri",
+    "image": "https://yagmur-guvenlik.vercel.app/assets/img/og-image.jpg",
+    "logo": "https://yagmur-guvenlik.vercel.app/assets/img/logo-256.png",
+    "telephone": "+90 532 230 61 22",
+    "email": "yagmurguvenlik2022@gmail.com",
+    "url": "https://yagmur-guvenlik.vercel.app/",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Yeşilbayır Mh. Sağduyu Cad. No: 88/A",
+      "addressLocality": "Mamak",
+      "addressRegion": "Ankara",
+      "addressCountry": "TR"
+    },
+    "areaServed": "Türkiye",
+    "openingHours": "Mo-Su 00:00-23:59",
+    "sameAs": ["https://www.instagram.com/yagmurguvenlik_teknolojileri/"]
+  }
+  </script>
 </head>
 <body>
 
-    <div id="scroll-progress"></div>
+  <a class="skip" href="#ana">İçeriğe geç</a>
 
-    <div class="social-proof" id="social-proof">
-        <i class="fa-solid fa-circle-check"></i>
-        <span id="sp-text">Ankara/Kızılay'dan yeni keşif talebi!</span>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__in">
+      <a href="#ana" class="brand" aria-label="Yağmur Güvenlik ana sayfa">
+        <img src="assets/img/logo-180.png" alt="" width="40" height="40">
+        <span class="brand__txt"><b>Yağmur</b> Güvenlik<small>Teknolojileri</small></span>
+      </a>
+      <nav class="menu" id="menu" aria-label="Ana menü">
+        <a href="#cozumler">Çözümler</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#referanslar">Referanslar</a>
+        <a href="#sss">S.S.S.</a>
+        <a href="#iletisim">İletişim</a>
+        <a href="tel:+905322306122" class="menu__phone"><i class="fa-solid fa-phone"></i> 0532 230 61 22</a>
+      </nav>
+      <div class="nav__cta">
+        <a href="tel:+905322306122" class="nav__tel"><span class="live-dot"></span><span>0532 230 61 22</span></a>
+        <a href="#teklif" class="btn btn--primary btn--sm">Ücretsiz Keşif</a>
+        <button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+      </div>
     </div>
+  </header>
 
-    <nav class="glass-nav">
-        <div class="logo">
-            <a href="#anasayfa">
-                <i class="fa-solid fa-shield-halved"></i> 
-                <span>Yağmur Güvenlik</span>
-            </a>
+  <main id="ana">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__media" aria-hidden="true">
+        <img src="assets/img/hero.jpg" alt="">
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <!-- camera viewfinder overlay -->
+      <div class="vf" aria-hidden="true">
+        <span class="vf__c vf__c--tl"></span><span class="vf__c vf__c--tr"></span>
+        <span class="vf__c vf__c--bl"></span><span class="vf__c vf__c--br"></span>
+        <div class="vf__top">
+          <span class="rec"><i></i>REC</span>
+          <span>CAM 01 · ANKARA</span>
         </div>
-        <ul class="menu">
-            <li><a href="#anasayfa">Ana Sayfa</a></li>
-            <li><a href="#hakkimizda">Hakkımızda</a></li>
-            <li><a href="#hizmetler">Hizmetlerimiz</a></li>
-            <li><a href="#galeri">Galeri</a></li>
-            <li><a href="#sss">S.S.S</a></li>
-            <li><a href="#iletisim">İletişim</a></li>
+        <div class="vf__bot">
+          <span id="vf-clock">--.--.---- --:--:--</span>
+          <span>4K · 30FPS · H.265</span>
+        </div>
+        <div class="vf__scan"></div>
+      </div>
+
+      <div class="wrap hero__in">
+        <p class="eyebrow"><span class="live-dot"></span> 15+ yıldır Ankara'da · 7/24 teknik destek</p>
+        <h1>Siz yokken de<br><em>her şey göz önünde.</em></h1>
+        <p class="hero__lead">Ev, iş yeri, site ve kurumlar için kamera, alarm, diyafon ve altyapı sistemleri. Keşfi ücretsiz yapıyor, kurulumu temiz bitiriyor, sonrasında da yanınızda kalıyoruz.</p>
+        <div class="hero__ctas">
+          <a href="#teklif" class="btn btn--primary btn--lg">Ücretsiz keşif iste <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="https://wa.me/905322306122?text=Merhaba%2C%20g%C3%BCvenlik%20sistemi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." class="btn btn--ghost btn--lg" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp'tan yaz</a>
+        </div>
+        <ul class="hero__proof">
+          <li><b>3000+</b><span>tamamlanan proje</span></li>
+          <li><b>20+</b><span>kamu referansı</span></li>
+          <li><b>24 saat</b><span>içinde arıza müdahalesi</span></li>
         </ul>
-        <div class="nav-actions">
-            <button id="theme-toggle" class="theme-btn" aria-label="Temayı Değiştir">
-                <i class="fa-solid fa-sun"></i>
-            </button>
-            <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
-        </div>
-    </nav>
+      </div>
+    </section>
 
-    <header id="anasayfa" class="hero">
-        <div class="particles">
-            <div class="particle"></div><div class="particle"></div><div class="particle"></div>
-            <div class="particle"></div>
+    <!-- ============ REFERENCE MARQUEE ============ -->
+    <section class="marquee" aria-label="Bazı referanslarımız">
+      <p class="marquee__label">Bize güvenenlerden bazıları</p>
+      <div class="marquee__track">
+        <div class="marquee__row">
+          <span>Çalışma Bakanlığı</span><span>Nike</span><span>Vakko</span><span>Mango</span><span>DeFacto</span><span>Kahve Dünyası</span><span>Orman Bakanlığı</span><span>Superstep</span><span>Algida İç Anadolu</span><span>Parla Wedding</span><span>John Filippo</span><span>Ayka</span>
+        </div>
+        <div class="marquee__row" aria-hidden="true">
+          <span>Çalışma Bakanlığı</span><span>Nike</span><span>Vakko</span><span>Mango</span><span>DeFacto</span><span>Kahve Dünyası</span><span>Orman Bakanlığı</span><span>Superstep</span><span>Algida İç Anadolu</span><span>Parla Wedding</span><span>John Filippo</span><span>Ayka</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SEGMENTS ============ -->
+    <section class="section" id="cozumler">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Size göre çözüm</p>
+          <h2>Neyi korumak istiyorsunuz?</h2>
+          <p>Her mekânın riski farklı. Sizinkine en yakın olanı seçin, ne yapacağımızı kısaca anlatalım.</p>
         </div>
 
-        <div class="hero-content animate-fade-in">
-            <div class="status-badge">
-                <span class="pulse-dot"></span> 7/24 Aktif Operasyon Merkezi
+        <div class="segs">
+          <article class="seg reveal" data-seg="Ev / Villa">
+            <i class="fa-solid fa-house-chimney seg__ic"></i>
+            <h3>Ev & Villa</h3>
+            <p>Tatildeyken bahçeyi, kapıyı ve çocukları telefonunuzdan izleyin. İzinsiz giriş olursa alarm çalsın, size anında bildirim gelsin.</p>
+            <ul><li>Mobil izleme</li><li>Kablosuz alarm</li><li>Görüntülü kapı</li></ul>
+            <button class="seg__go" type="button">Ev için teklif al <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+          <article class="seg reveal" data-seg="Mağaza / Dükkan">
+            <i class="fa-solid fa-store seg__ic"></i>
+            <h3>Mağaza & Zincir</h3>
+            <p>Kasa, giriş ve depo net görünsün. Şubelerinizi tek ekrandan izleyin. Nike, Vakko ve Mango mağazalarına kurduğumuz düzenin aynısı.</p>
+            <ul><li>Kasa görüş açısı</li><li>Çoklu şube izleme</li><li>Anons sistemi</li></ul>
+            <button class="seg__go" type="button">Mağaza için teklif al <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+          <article class="seg reveal" data-seg="Ofis / Kurumsal">
+            <i class="fa-solid fa-building seg__ic"></i>
+            <h3>Ofis & Kurumsal</h3>
+            <p>Network kablolama, rack kabin düzeni, kartlı geçiş ve kamera aynı ekipten. Tek muhatap, düzgün etiketlenmiş bir altyapı.</p>
+            <ul><li>Cat6 / fiber altyapı</li><li>Rack düzenleme</li><li>Toplantı salonu ses</li></ul>
+            <button class="seg__go" type="button">Ofis için teklif al <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+          <article class="seg reveal" data-seg="Apartman / Site">
+            <i class="fa-solid fa-city seg__ic"></i>
+            <h3>Apartman & Site</h3>
+            <p>Görüntülü diyafon, şifreli ve kartlı giriş, otopark ve ortak alan kameraları. Yöneticiler için bakımı kolay, sakinler için güvenli.</p>
+            <ul><li>Görüntülü diyafon</li><li>Otopark kameraları</li><li>Kartlı giriş</li></ul>
+            <button class="seg__go" type="button">Site için teklif al <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+          <article class="seg reveal" data-seg="Fabrika / Depo">
+            <i class="fa-solid fa-industry seg__ic"></i>
+            <h3>Fabrika & Depo</h3>
+            <p>Geniş çevre, gece görüşü ve uzun kayıt süresi. Yangın algılama ile birlikte, sahaya uygun dayanıklı ekipman.</p>
+            <ul><li>Gece görüşlü PTZ</li><li>Yangın alarm</li><li>Uzun süreli kayıt</li></ul>
+            <button class="seg__go" type="button">Tesis için teklif al <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+          <article class="seg reveal" data-seg="Kamu Kurumu">
+            <i class="fa-solid fa-landmark seg__ic"></i>
+            <h3>Kamu Kurumları</h3>
+            <p>Bakanlıklar ve emniyet birimleri dahil 20'den fazla kamu projesi. Şartnameye uygun projelendirme ve belgeli teslim.</p>
+            <ul><li>Şartnameye uygun proje</li><li>Belgeli teslim</li><li>Bakım anlaşması</li></ul>
+            <button class="seg__go" type="button">Kurum için teklif al <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section section--alt" id="hizmetler">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Hizmetler</p>
+          <h2>Tek ekip, eksiksiz güvenlik.</h2>
+          <p>Kameradan kabloya kadar her şeyi aynı ekip kuruyor. Sorumluluğu başka firmaya atmıyoruz.</p>
+        </div>
+
+        <div class="bento">
+          <article class="svc svc--xl reveal">
+            <img src="assets/img/kamera.jpg" alt="Direğe monte edilmiş güvenlik kameraları" loading="lazy">
+            <div class="svc__body">
+              <span class="svc__tag">En çok tercih edilen</span>
+              <h3>Güvenlik Kamerası Sistemleri</h3>
+              <p>IP ve HD analog, 4K'ya kadar çözünürlük, gece görüşü ve telefondan canlı izleme. Kayıt süresini ihtiyacınıza göre 15 günden 6 aya kadar ayarlıyoruz.</p>
             </div>
-            
-            <h2>Geleceğin Güvenliğini <br> <span class="typewriter-text"></span><span class="cursor">|</span></h2>
-            <p>Bakanlıklardan dünya devlerine; profesyonel teknoloji çözümleri.</p>
-            
-            <div class="hero-buttons">
-                <a href="#iletisim" class="btn ripple-btn magnetic-btn">Hemen Teklif Alın</a>
-                <a href="#galeri" class="btn btn-outline ripple-btn magnetic-btn">Projeleri İncele</a>
+          </article>
+          <article class="svc reveal">
+            <img src="assets/img/diyafon.jpg" alt="Şifreli görüntülü diyafon paneli" loading="lazy">
+            <div class="svc__body">
+              <h3>Görüntülü Diyafon</h3>
+              <p>Villa ve çok daireli siteler için şifreli, kartlı, görüntülü interkom.</p>
             </div>
+          </article>
+          <article class="svc reveal">
+            <img src="assets/img/yangin.jpg" alt="Adresli yangın alarm santrali" loading="lazy">
+            <div class="svc__body">
+              <h3>Yangın Alarm</h3>
+              <p>Adresli ve konvansiyonel santraller, dedektör ve buton kurulumu.</p>
+            </div>
+          </article>
+          <article class="svc svc--wide reveal">
+            <img src="assets/img/ses-sistemi.jpg" alt="Konferans salonu ses ve görüntü sistemi" loading="lazy">
+            <div class="svc__body">
+              <h3>Profesyonel Ses Sistemleri</h3>
+              <p>Toplantı salonu, mağaza ve etkinlik alanları için anons ve müzik yayın sistemleri.</p>
+            </div>
+          </article>
+          <article class="svc svc--icon reveal">
+            <i class="fa-solid fa-bell"></i>
+            <h3>Hırsız Alarm</h3>
+            <p>Kablolu ve kablosuz paneller. Elektrik kesilse de yedek aküyle çalışmaya devam eder.</p>
+          </article>
+          <article class="svc svc--icon reveal">
+            <i class="fa-solid fa-network-wired"></i>
+            <h3>Network & Altyapı</h3>
+            <p>Cat6/Cat7 ve fiber kablolama, rack kabin düzenleme, etiketleme.</p>
+          </article>
+          <article class="svc svc--icon reveal">
+            <i class="fa-solid fa-bolt"></i>
+            <h3>Elektrik Tesisatı</h3>
+            <p>Pano kurulumu, iç ve dış tesisat, arıza tespiti ve onarımı.</p>
+          </article>
         </div>
-    </header>
+      </div>
+    </section>
 
-    <div class="tech-slider">
-        <div class="tech-track">
-            <span>HIKVISION</span> • <span>DAHUA</span> • <span>NEUTRON</span> • <span>DSC</span> • <span>PARADOX</span> • <span>AUDIO</span> • <span>NETAŞ</span> • <span>CENKAY</span> • 
-            <span>HIKVISION</span> • <span>DAHUA</span> • <span>NEUTRON</span> • <span>DSC</span> • <span>PARADOX</span> • <span>AUDIO</span> • <span>NETAŞ</span> • <span>CENKAY</span>
+    <!-- ============ WHY US ============ -->
+    <section class="section why">
+      <div class="wrap why__in">
+        <div class="why__media reveal">
+          <img src="assets/img/izleme.jpg" alt="Çok kameralı izleme ekranı" loading="lazy">
+          <div class="why__badge">
+            <b>15+</b>
+            <span>yıllık saha<br>tecrübesi</span>
+          </div>
         </div>
+        <div class="why__txt">
+          <div class="head head--left reveal">
+            <p class="kicker">Neden Yağmur Güvenlik?</p>
+            <h2>Kurulum bitince iş bitmiyor.</h2>
+            <p>Çoğu firma cihazı takıp gidiyor. Biz kullanmayı öğretiyoruz, telefonunuza kuruyoruz ve bir sorun çıktığında yine biz geliyoruz.</p>
+          </div>
+          <ul class="why__list">
+            <li class="reveal"><i class="fa-solid fa-magnifying-glass-location"></i><div><b>Ücretsiz yerinde keşif</b><span>Mekânı görmeden fiyat vermiyoruz, gelip bakıyoruz. Keşif için ücret almıyoruz.</span></div></li>
+            <li class="reveal"><i class="fa-solid fa-ruler-combined"></i><div><b>Temiz işçilik</b><span>Kablolar ortada kalmıyor. Kanal içinden, düzgün ve etiketli çekiyoruz.</span></div></li>
+            <li class="reveal"><i class="fa-solid fa-shield-halved"></i><div><b>Çift garanti</b><span>Cihazlara distribütör garantisi, işçiliğimize de ayrıca kendi garantimiz.</span></div></li>
+            <li class="reveal"><i class="fa-solid fa-bolt-lightning"></i><div><b>Hızlı müdahale</b><span>Arızada aynı gün, en geç 24 saat içinde yanınızdayız.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats" aria-label="Rakamlarla Yağmur Güvenlik">
+      <div class="wrap stats__in">
+        <div class="stat reveal"><b class="count" data-to="15" data-suffix="+">0</b><span>Yıllık tecrübe</span></div>
+        <div class="stat reveal"><b class="count" data-to="3000" data-suffix="+">0</b><span>Tamamlanan proje</span></div>
+        <div class="stat reveal"><b class="count" data-to="2500" data-suffix="+">0</b><span>Mutlu müşteri</span></div>
+        <div class="stat reveal"><b class="count" data-to="20" data-suffix="+">0</b><span>Kamu referansı</span></div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section" id="surec">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Nasıl çalışıyoruz?</p>
+          <h2>Dört adımda, sürprizsiz.</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal"><span class="step__n">01</span><h3>Ücretsiz keşif</h3><p>Uzmanımız gelir, mekânı ve riskleri yerinde inceler.</p></li>
+          <li class="step reveal"><span class="step__n">02</span><h3>Net teklif</h3><p>Cihaz listesi ve fiyat yazılı gelir. Sürpriz kalem çıkmaz.</p></li>
+          <li class="step reveal"><span class="step__n">03</span><h3>Temiz kurulum</h3><p>Sistem kurulur, test edilir, kablo kirliliği bırakılmaz.</p></li>
+          <li class="step reveal"><span class="step__n">04</span><h3>Eğitim & destek</h3><p>Telefonunuza kurulur, kullanımı öğretilir, destek başlar.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ QUOTE WIZARD ============ -->
+    <section class="section section--alt quote" id="teklif">
+      <div class="wrap quote__in">
+        <div class="quote__intro reveal">
+          <p class="kicker">Ücretsiz keşif talebi</p>
+          <h2>30 saniyede teklif isteyin.</h2>
+          <p>Birkaç soruyu cevaplayın, talebiniz WhatsApp üzerinden doğrudan bize gelsin. En kısa sürede sizi arayıp keşif saatini birlikte belirleyelim.</p>
+          <ul class="quote__perks">
+            <li><i class="fa-solid fa-check"></i> Keşif ücretsiz, bağlayıcı değil</li>
+            <li><i class="fa-solid fa-check"></i> Bütçenize göre birden fazla seçenek</li>
+            <li><i class="fa-solid fa-check"></i> Yazılı ve net fiyat</li>
+          </ul>
+          <div class="quote__direct">
+            <span>Beklemek istemiyor musunuz?</span>
+            <a href="tel:+905322306122"><i class="fa-solid fa-phone"></i> 0532 230 61 22</a>
+          </div>
+        </div>
+
+        <form class="wiz reveal" id="wiz" novalidate>
+          <div class="wiz__bar"><span id="wiz-progress"></span></div>
+          <p class="wiz__count"><span id="wiz-step-no">1</span> / 4</p>
+
+          <fieldset class="wiz__step is-active" data-step="1">
+            <legend>Nereye kurulum yapılacak?</legend>
+            <div class="chips chips--grid" data-name="mekan" data-single>
+              <button type="button" class="chip" data-v="Ev / Villa"><i class="fa-solid fa-house-chimney"></i>Ev / Villa</button>
+              <button type="button" class="chip" data-v="Mağaza / Dükkan"><i class="fa-solid fa-store"></i>Mağaza / Dükkan</button>
+              <button type="button" class="chip" data-v="Ofis / Kurumsal"><i class="fa-solid fa-building"></i>Ofis / Kurumsal</button>
+              <button type="button" class="chip" data-v="Apartman / Site"><i class="fa-solid fa-city"></i>Apartman / Site</button>
+              <button type="button" class="chip" data-v="Fabrika / Depo"><i class="fa-solid fa-industry"></i>Fabrika / Depo</button>
+              <button type="button" class="chip" data-v="Kamu Kurumu"><i class="fa-solid fa-landmark"></i>Kamu Kurumu</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="wiz__step" data-step="2">
+            <legend>Hangi sistemlerle ilgileniyorsunuz? <small>Birden fazla seçebilirsiniz</small></legend>
+            <div class="chips" data-name="sistem">
+              <button type="button" class="chip" data-v="Güvenlik kamerası">Güvenlik kamerası</button>
+              <button type="button" class="chip" data-v="Hırsız alarm">Hırsız alarm</button>
+              <button type="button" class="chip" data-v="Görüntülü diyafon">Görüntülü diyafon</button>
+              <button type="button" class="chip" data-v="Yangın alarm">Yangın alarm</button>
+              <button type="button" class="chip" data-v="Network / altyapı">Network / altyapı</button>
+              <button type="button" class="chip" data-v="Ses sistemi">Ses sistemi</button>
+              <button type="button" class="chip" data-v="Elektrik tesisatı">Elektrik tesisatı</button>
+              <button type="button" class="chip" data-v="Mevcut sistemi yenileme">Mevcut sistemi yenileme</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="wiz__step" data-step="3">
+            <legend>Mekân ne büyüklükte?</legend>
+            <div class="chips chips--grid" data-name="buyukluk" data-single>
+              <button type="button" class="chip" data-v="Küçük (tek kat / 1-4 kamera)">Küçük<small>tek kat · 1-4 kamera</small></button>
+              <button type="button" class="chip" data-v="Orta (5-8 kamera)">Orta<small>5-8 kamera</small></button>
+              <button type="button" class="chip" data-v="Büyük (9-16 kamera)">Büyük<small>9-16 kamera</small></button>
+              <button type="button" class="chip" data-v="Çok büyük (16+ kamera)">Çok büyük<small>16+ kamera</small></button>
+              <button type="button" class="chip chip--span" data-v="Bilmiyorum, keşifte belirlensin">Bilmiyorum, keşifte belirlensin</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="wiz__step" data-step="4">
+            <legend>Size nasıl ulaşalım?</legend>
+            <div class="fields">
+              <label class="field"><span>Adınız soyadınız</span><input type="text" name="ad" autocomplete="name" required></label>
+              <label class="field"><span>Telefon</span><input type="tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx" required></label>
+              <label class="field"><span>İlçe / semt</span><input type="text" name="ilce" placeholder="Örn. Çankaya"></label>
+              <label class="field field--full"><span>Eklemek istedikleriniz <em>(isteğe bağlı)</em></span><textarea name="not" rows="3"></textarea></label>
+            </div>
+          </fieldset>
+
+          <p class="wiz__err" id="wiz-err" role="alert"></p>
+
+          <div class="wiz__nav">
+            <button type="button" class="btn btn--text" id="wiz-back" hidden><i class="fa-solid fa-arrow-left"></i> Geri</button>
+            <button type="button" class="btn btn--primary" id="wiz-next">Devam <i class="fa-solid fa-arrow-right"></i></button>
+            <button type="submit" class="btn btn--wa" id="wiz-send" hidden><i class="fa-brands fa-whatsapp"></i> WhatsApp ile gönder</button>
+          </div>
+          <p class="wiz__note">Gönder'e bastığınızda WhatsApp açılır, mesajınız hazır gelir. Bilgileriniz bu sitede saklanmaz.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projeler">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Sahadan</p>
+          <h2>Kurduğumuz sistemlerden kareler.</h2>
+          <p>Stok fotoğraf yok. Hepsi bizim yaptığımız işler.</p>
+        </div>
+
+        <div class="filters reveal" role="tablist" aria-label="Proje filtreleri">
+          <button class="filter is-on" data-f="all" role="tab" aria-selected="true">Tümü</button>
+          <button class="filter" data-f="magaza" role="tab" aria-selected="false">Mağaza & AVM</button>
+          <button class="filter" data-f="kurumsal" role="tab" aria-selected="false">Kurumsal & Bina</button>
+          <button class="filter" data-f="izleme" role="tab" aria-selected="false">İzleme ekranları</button>
+          <button class="filter" data-f="saha" role="tab" aria-selected="false">Saha kurulum</button>
+        </div>
+
+        <div class="gal" id="gal">
+          <figure class="gi gi--tall" data-c="magaza"><img src="assets/img/proje-11.jpg" alt="Mango mağazası güvenlik sistemi" loading="lazy"><figcaption>Mango mağazası</figcaption></figure>
+          <figure class="gi" data-c="izleme"><img src="assets/img/proje-21.jpg" alt="16 kanallı izleme ekranı" loading="lazy"><figcaption>Çok kanallı izleme</figcaption></figure>
+          <figure class="gi" data-c="kurumsal"><img src="assets/img/proje-12.jpg" alt="Kurumsal bina dış cephe kamera kurulumu" loading="lazy"><figcaption>Kurumsal bina</figcaption></figure>
+          <figure class="gi gi--tall" data-c="saha"><img src="assets/img/proje-14.jpg" alt="Direğe monte çoklu kamera" loading="lazy"><figcaption>Direk kamera montajı</figcaption></figure>
+          <figure class="gi" data-c="kurumsal"><img src="assets/img/proje-3.jpg" alt="Konferans salonu ses ve görüntü sistemi" loading="lazy"><figcaption>Konferans salonu</figcaption></figure>
+          <figure class="gi" data-c="izleme"><img src="assets/img/proje-15.jpg" alt="Ofiste izleme monitörü" loading="lazy"><figcaption>Ofis izleme</figcaption></figure>
+          <figure class="gi gi--tall" data-c="magaza"><img src="assets/img/proje-25.jpg" alt="AVM içi kamera kurulumu" loading="lazy"><figcaption>AVM projesi</figcaption></figure>
+          <figure class="gi" data-c="magaza"><img src="assets/img/proje-17.jpg" alt="Giyim mağazası vitrin" loading="lazy"><figcaption>Perakende mağaza</figcaption></figure>
+          <figure class="gi" data-c="izleme"><img src="assets/img/proje-22.jpg" alt="Gece görüş kamera ekranı" loading="lazy"><figcaption>Gece görüş kayıtları</figcaption></figure>
+          <figure class="gi gi--tall" data-c="saha"><img src="assets/img/proje-9.jpg" alt="Görüntülü diyafon panelleri" loading="lazy"><figcaption>Diyafon panelleri</figcaption></figure>
+          <figure class="gi" data-c="kurumsal"><img src="assets/img/proje-16.jpg" alt="Bina lobisi" loading="lazy"><figcaption>Bina lobisi</figcaption></figure>
+          <figure class="gi" data-c="izleme"><img src="assets/img/proje-23.jpg" alt="Kamera kayıt ekranı" loading="lazy"><figcaption>Kayıt sistemi</figcaption></figure>
+          <figure class="gi" data-c="kurumsal"><img src="assets/img/proje-6.jpg" alt="İş yeri dış cephe kamera kurulumu" loading="lazy"><figcaption>İş yeri cephesi</figcaption></figure>
+          <figure class="gi" data-c="magaza"><img src="assets/img/proje-8.jpg" alt="Kafe dış mekân kamera kurulumu" loading="lazy"><figcaption>Kafe dış mekân</figcaption></figure>
+          <figure class="gi" data-c="izleme"><img src="assets/img/proje-24.jpg" alt="Tesis izleme ekranı" loading="lazy"><figcaption>Tesis izleme</figcaption></figure>
+          <figure class="gi" data-c="saha"><img src="assets/img/yangin.jpg" alt="Adresli yangın alarm santrali" loading="lazy"><figcaption>Yangın alarm santrali</figcaption></figure>
+          <figure class="gi" data-c="izleme"><img src="assets/img/proje-19.jpg" alt="Otopark kamera görüntüsü" loading="lazy"><figcaption>Otopark izleme</figcaption></figure>
+          <figure class="gi" data-c="magaza"><img src="assets/img/proje-7.jpg" alt="Mağaza girişi" loading="lazy"><figcaption>Mağaza girişi</figcaption></figure>
+          <figure class="gi" data-c="izleme"><img src="assets/img/proje-10.jpg" alt="Kamera izleme monitörü" loading="lazy"><figcaption>Monitör kurulumu</figcaption></figure>
+          <figure class="gi" data-c="izleme"><img src="assets/img/proje-4.jpg" alt="Araç takibi kamera ekranı" loading="lazy"><figcaption>Araç takibi</figcaption></figure>
+          <figure class="gi" data-c="saha"><img src="assets/img/diyafon.jpg" alt="Görüntülü diyafon" loading="lazy"><figcaption>Görüntülü diyafon</figcaption></figure>
+          <figure class="gi" data-c="saha"><img src="assets/img/proje-18.jpg" alt="Showroom kamera ve alarm ürünleri" loading="lazy"><figcaption>Showroom</figcaption></figure>
+          <figure class="gi" data-c="izleme"><img src="assets/img/izleme-2.jpg" alt="Masaüstü kamera izleme ekranı" loading="lazy"><figcaption>Masaüstü izleme</figcaption></figure>
+          <figure class="gi" data-c="saha"><img src="assets/img/proje-20.jpg" alt="Güvenlik ürünleri showroom" loading="lazy"><figcaption>Ürün showroom</figcaption></figure>
+          <figure class="gi" data-c="saha"><img src="assets/img/showroom-1.jpg" alt="Mağaza vitrini güvenlik ürünleri" loading="lazy"><figcaption>Vitrin</figcaption></figure>
+        </div>
+        <div class="gal__more">
+          <button class="btn btn--ghost" id="gal-more">Daha fazla göster</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REFERENCES ============ -->
+    <section class="section section--alt" id="referanslar">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Referanslar</p>
+          <h2>Bakanlıklardan dünya markalarına.</h2>
+          <p>Hassas kurumlar ve kalabalık mağazalar bize güveniyorsa, evinizi ve iş yerinizi de gönül rahatlığıyla emanet edebilirsiniz.</p>
+        </div>
+        <div class="refs">
+          <div class="refs__col reveal">
+            <h3><i class="fa-solid fa-landmark"></i> Kamu</h3>
+            <ul><li>Çalışma Bakanlığı</li><li>Orman Bakanlığı</li><li>Polis Merkezi (Kızılay)</li></ul>
+          </div>
+          <div class="refs__col reveal">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Perakende & Moda</h3>
+            <ul><li>Nike</li><li>Vakko · Vakkorama · V2K</li><li>Mango</li><li>DeFacto</li><li>Superstep</li><li>John Filippo</li><li>Ayka</li><li>Occasion</li></ul>
+          </div>
+          <div class="refs__col reveal">
+            <h3><i class="fa-solid fa-briefcase"></i> Hizmet & Sanayi</h3>
+            <ul><li>Kahve Dünyası</li><li>Algida İç Anadolu</li><li>Ayaz AS Asansör</li><li>Parla Wedding</li><li>Valley Wedding</li><li>Ankalia</li></ul>
+          </div>
+        </div>
+        <div class="brands reveal">
+          <span>Kurduğumuz markalar</span>
+          <ul><li>Hikvision</li><li>Dahua</li><li>Paradox</li><li>DSC</li><li>Neutron</li><li>Audio</li><li>Netaş</li><li>Cenkay</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="sss">
+      <div class="wrap faq">
+        <div class="head head--left reveal">
+          <p class="kicker">Sıkça sorulanlar</p>
+          <h2>Aklınızdaki sorular.</h2>
+          <p>Burada cevabını bulamadığınız bir şey varsa arayın, telefonda anlatalım.</p>
+          <a href="tel:+905322306122" class="btn btn--ghost"><i class="fa-solid fa-phone"></i> Bizi arayın</a>
+        </div>
+        <div class="faq__list">
+          <details class="qa reveal" open>
+            <summary>Ücretsiz keşif nasıl işliyor?</summary>
+            <p>Bizi aradığınızda ya da formu gönderdiğinizde size uygun bir saat belirliyoruz. Uzmanımız mekâna gelip risk analizi yapıyor, sonra bütçenize uygun cihazlarla yazılı teklif hazırlıyoruz. Keşif için ücret almıyoruz, teklifi kabul etmek zorunda değilsiniz.</p>
+          </details>
+          <details class="qa reveal">
+            <summary>Kameraları telefonumdan izleyebilir miyim?</summary>
+            <p>Evet. Kurduğumuz IP ve HD analog sistemlerin hepsi mobil uygulamayla 7/24 canlı izlenebiliyor, geçmiş kayıtlara da telefondan ulaşabiliyorsunuz. Uygulamayı kurulum günü telefonunuza biz kuruyoruz.</p>
+          </details>
+          <details class="qa reveal">
+            <summary>Sistemlerin garantisi var mı?</summary>
+            <p>Kullandığımız tüm cihazlar distribütör garantisi altında. Ayrıca kendi işçiliğimiz ve altyapı kurulumumuz için ek hizmet garantisi veriyoruz.</p>
+          </details>
+          <details class="qa reveal">
+            <summary>Elektrik kesilince alarm ve kameralar çalışır mı?</summary>
+            <p>Hırsız alarm panellerinde dahili yedek akü bulunuyor. Kamera sistemine isteğe bağlı UPS (kesintisiz güç kaynağı) ekleyerek kesintide de saatlerce kayda devam etmesini sağlıyoruz.</p>
+          </details>
+          <details class="qa reveal">
+            <summary>Kayıtlar kaç gün saklanıyor?</summary>
+            <p>Kamera sayısına ve takılan disk kapasitesine göre değişiyor. Standart projelerde 15 günden başlıyor, isterseniz 3-6 ay geriye dönük kayıt tutan sistemler kuruyoruz.</p>
+          </details>
+          <details class="qa reveal">
+            <summary>Eski kamera sistemimi yenileyebilir misiniz?</summary>
+            <p>Evet. Kablo altyapınız sağlamsa sadece kayıt cihazını ve kameraları güncel 4K / Full HD modellerle değiştiriyoruz. Bu da maliyeti ciddi şekilde düşürüyor.</p>
+          </details>
+          <details class="qa reveal">
+            <summary>Network ve rack kabin düzenlemesi yapıyor musunuz?</summary>
+            <p>Zayıf akım sistemleri uzmanlık alanımız. Yeni ofislerin fiber ve Cat6 altyapısını çekiyor, karışmış server odalarını ve rack kabinleri baştan düzenleyip etiketliyoruz.</p>
+          </details>
+          <details class="qa reveal">
+            <summary>Arızada ne kadar sürede geliyorsunuz?</summary>
+            <p>Bölgeye göre değişmekle birlikte acil taleplere aynı gün, en geç 24 saat içinde müdahale ediyoruz.</p>
+          </details>
+          <details class="qa reveal">
+            <summary>Sadece Ankara'da mı hizmet veriyorsunuz?</summary>
+            <p>Merkezimiz Ankara'da. Kurumsal firmalar ve büyük projeler için Türkiye'nin her yerinde kurulum yapıyoruz.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="band">
+      <div class="wrap band__in reveal">
+        <div>
+          <h2>Güvenliği sonraya bırakmayın.</h2>
+          <p>Bugün arayın, keşif için size uygun bir saat ayarlayalım.</p>
+        </div>
+        <div class="band__ctas">
+          <a href="tel:+905322306122" class="btn btn--dark btn--lg"><i class="fa-solid fa-phone"></i> Hemen ara</a>
+          <a href="#teklif" class="btn btn--outline-dark btn--lg">Teklif formu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="iletisim">
+      <div class="wrap contact">
+        <div class="contact__info reveal">
+          <p class="kicker">İletişim</p>
+          <h2>Bize ulaşın.</h2>
+          <ul class="cards">
+            <li><a href="tel:+905322306122"><i class="fa-solid fa-phone"></i><span><small>Telefon · 7/24</small>0532 230 61 22</span></a></li>
+            <li><a href="https://wa.me/905322306122" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span><small>WhatsApp</small>Mesaj gönderin</span></a></li>
+            <li><a href="mailto:yagmurguvenlik2022@gmail.com"><i class="fa-solid fa-envelope"></i><span><small>E-posta</small>yagmurguvenlik2022@gmail.com</span></a></li>
+            <li><a href="https://www.instagram.com/yagmurguvenlik_teknolojileri/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i><span><small>Instagram</small>@yagmurguvenlik_teknolojileri</span></a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Ye%C5%9Filbay%C4%B1r+Mh.+Sa%C4%9Fduyu+Cad.+No%3A88%2FA+Mamak+Ankara" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i><span><small>Merkez ofis</small>Yeşilbayır Mh. Sağduyu Cad. No: 88/A, Mamak / Ankara</span></a></li>
+          </ul>
+        </div>
+        <div class="contact__map reveal">
+          <iframe title="Yağmur Güvenlik konumu" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Ye%C5%9Filbay%C4%B1r+Mh.+Sa%C4%9Fduyu+Cad.+No%3A88+Mamak+Ankara&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <div class="foot__brand">
+        <img src="assets/img/logo-180.png" alt="Yağmur Güvenlik Teknolojileri logosu" width="56" height="56" loading="lazy">
+        <p>Ankara merkezli güvenlik teknolojileri. Kamera, alarm, diyafon, yangın, network ve ses sistemleri.</p>
+      </div>
+      <div>
+        <h4>Hizmetler</h4>
+        <ul><li><a href="#hizmetler">Güvenlik kamerası</a></li><li><a href="#hizmetler">Hırsız alarm</a></li><li><a href="#hizmetler">Görüntülü diyafon</a></li><li><a href="#hizmetler">Yangın alarm</a></li><li><a href="#hizmetler">Network altyapı</a></li></ul>
+      </div>
+      <div>
+        <h4>Kurumsal</h4>
+        <ul><li><a href="#projeler">Projeler</a></li><li><a href="#referanslar">Referanslar</a></li><li><a href="#sss">S.S.S.</a></li><li><a href="#teklif">Teklif al</a></li></ul>
+      </div>
+      <div>
+        <h4>İletişim</h4>
+        <ul><li><a href="tel:+905322306122">0532 230 61 22</a></li><li><a href="mailto:yagmurguvenlik2022@gmail.com">E-posta gönder</a></li><li>Mamak / Ankara</li></ul>
+      </div>
     </div>
-
-    <div class="stats-section reveal">
-        <div class="stat-box">
-            <i class="fa-solid fa-building-columns"></i>
-            <h3 class="counter" data-target="20">0</h3>
-            <p>Kamu Referansı</p>
-        </div>
-        <div class="stat-box">
-            <i class="fa-solid fa-users"></i>
-            <h3 class="counter" data-target="2500">0</h3>
-            <p>Mutlu Müşteri</p>
-        </div>
-        <div class="stat-box">
-            <i class="fa-solid fa-check-double"></i>
-            <h3 class="counter" data-target="3000">0</h3>
-            <p>Tamamlanan Proje</p>
-        </div>
-        <div class="stat-box">
-            <i class="fa-solid fa-headset"></i>
-            <h3>7/24</h3>
-            <p>Teknik Destek</p>
-        </div>
+    <div class="wrap foot__bot">
+      <span>© <span id="year">2026</span> Yağmur Güvenlik Teknolojileri. Tüm hakları saklıdır.</span>
+      <a href="#ana">Başa dön <i class="fa-solid fa-arrow-up"></i></a>
     </div>
+  </footer>
 
-    <section id="hakkimizda" class="about-section">
-        <div class="about-container glass-container reveal">
-            <div class="about-content">
-                <h2 class="about-title">15 Yılı Aşkın Güven ve Teknoloji</h2>
-                <p class="about-text">
-                    Yağmur Güvenlik Teknolojileri olarak, <strong>15 yılı aşkın süredir</strong> sektördeki köklü tecrübemizle yaşam ve çalışma alanlarınızı geleceğin standartlarıyla koruyoruz. Kamera, hırsız alarmı, interkom ve kapsamlı ağ (network) altyapı sistemlerinde Ankara merkezli olmak üzere tüm Türkiye'ye profesyonel, kalıcı ve elit çözümler sunuyoruz.
-                </p>
-                <p class="about-text">
-                    Çalışma Bakanlığı gibi üst düzey kamu kurumlarından, Nike ve Vakko gibi küresel perakende devlerine kadar uzanan referans ağımız; işimize duyduğumuz saygının ve sıfır hata prensibiyle çalışan uzman kadromuzun en büyük kanıtıdır. Güvenlik, şansa bırakılamayacak kadar değerlidir.
-                </p>
-                <div class="about-highlights">
-                    <div class="highlight"><i class="fa-solid fa-shield-check"></i> Sıfır Hata Prensibi</div>
-                    <div class="highlight"><i class="fa-solid fa-microchip"></i> Son Teknoloji Ürünler</div>
-                    <div class="highlight"><i class="fa-solid fa-user-tie"></i> Uzman Mühendislik</div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- floating + mobile action bar -->
+  <a href="https://wa.me/905322306122?text=Merhaba%2C%20bilgi%20almak%20istiyorum." class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp ile yazın"><i class="fa-brands fa-whatsapp"></i><span>Hemen yazın</span></a>
 
-    <section id="hizmetler" class="services">
-        <div class="section-title reveal">
-            <h2>Neler Yapıyoruz?</h2>
-            <p>Sizin için özelleştirilmiş profesyonel teknoloji çözümlerimiz.</p>
-        </div>
-        <div class="service-container">
-            <div class="service-box reveal stagger-1 spotlight-card">
-                <div class="service-icon"><i class="fa-solid fa-camera"></i></div>
-                <img src="images/alarm.jpg" onerror="this.src='https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=500'" alt="Kamera Sistemleri">
-                <h3>Güvenlik Kameraları</h3>
-                <p>7/24 izlenebilir, yüksek çözünürlüklü ve mobil uyumlu IP/Analog kamera sistemleri.</p>
-            </div>
-            <div class="service-box reveal stagger-2 spotlight-card">
-                <div class="service-icon"><i class="fa-solid fa-bell"></i></div>
-                <img src="images/hirsiz-alarm.jpg" onerror="this.src='https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=500'" alt="Alarm Sistemleri">
-                <h3>Hırsız Alarm Sistemleri</h3>
-                <p>Kablolu/kablosuz modern alarm sistemleri ile ev ve iş yerlerinizi anında koruyun.</p>
-            </div>
-            <div class="service-box reveal stagger-3 spotlight-card">
-                <div class="service-icon"><i class="fa-solid fa-house-user"></i></div>
-                <img src="images/görüntülü.jpg" onerror="this.src='https://images.unsplash.com/photo-1601053163177-33a8c66e288e?auto=format&fit=crop&w=500'" alt="İnterkom Sistemleri">
-                <h3>Görüntülü Diyafon</h3>
-                <p>Apartman ve siteler için şifreli, kartlı ve görüntülü interkom sistemleri.</p>
-            </div>
-            <div class="service-box reveal stagger-4 spotlight-card">
-                <div class="service-icon"><i class="fa-solid fa-network-wired"></i></div>
-                <img src="images/altyapı.jpg" onerror="this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc51?auto=format&fit=crop&w=500'" alt="Ağ ve Altyapı">
-                <h3>Ağ & Altyapı Çözümleri</h3>
-                <p>Güvenli Cat6/Cat7 kablolama, rack kabin düzenlemeleri ve yangın alarm altyapısı.</p>
-            </div>
-            <div class="service-box reveal stagger-5 spotlight-card">
-                <div class="service-icon"><i class="fa-solid fa-volume-high"></i></div>
-                <img src="images/ses.jpg" onerror="this.src='https://images.unsplash.com/photo-1520194689617-6d113ae8b005?auto=format&fit=crop&w=500'" alt="Ses Sistemleri">
-                <h3>Profesyonel Ses Sistemleri</h3>
-                <p>Toplantı salonları, mağazalar ve etkinlik alanları için yüksek kaliteli anons sistemleri.</p>
-            </div>
-            <div class="service-box reveal stagger-6 spotlight-card">
-                <div class="service-icon"><i class="fa-solid fa-bolt"></i></div>
-                <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=500" alt="Elektrik">
-                <h3>Elektrik Tesisatı</h3>
-                <p>Bina içi ve dışı profesyonel elektrik tesisatı, pano kurulumu, arıza tespiti ve onarımı.</p>
-            </div>
-        </div>
-    </section>
+  <nav class="mbar" aria-label="Hızlı iletişim">
+    <a href="tel:+905322306122"><i class="fa-solid fa-phone"></i>Ara</a>
+    <a href="https://wa.me/905322306122?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="mbar__wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+    <a href="#teklif" class="mbar__cta"><i class="fa-solid fa-clipboard-check"></i>Teklif Al</a>
+  </nav>
 
-    <section id="surec" class="process-section">
-        <div class="section-title reveal">
-            <h2>Nasıl Çalışıyoruz?</h2>
-            <p>Size en iyi hizmeti sunmak için profesyonel adımlarımız.</p>
-        </div>
-        <div class="process-container reveal">
-            <div class="process-step stagger-1">
-                <div class="step-number">1</div>
-                <h3>Ücretsiz Keşif</h3>
-                <p>Uzman ekibimiz mekanınızı ziyaret ederek ihtiyaçlarınızı yerinde analiz eder.</p>
-            </div>
-            <div class="process-step stagger-2">
-                <div class="step-number">2</div>
-                <h3>Projelendirme</h3>
-                <p>Bütçenize ve güvenliğinize en uygun cihazlar seçilerek kusursuz proje çizilir.</p>
-            </div>
-            <div class="process-step stagger-3">
-                <div class="step-number">3</div>
-                <h3>Kusursuz Kurulum</h3>
-                <p>Kablolama kirliliği yaratmadan, estetik ve titiz bir işçilikle sistem kurulur.</p>
-            </div>
-            <div class="process-step stagger-4">
-                <div class="step-number">4</div>
-                <h3>Eğitim & Destek</h3>
-                <p>Sistem kullanımı öğretilir ve 7/24 kesintisiz teknik destek başlatılır.</p>
-            </div>
-        </div>
-    </section>
+  <!-- lightbox -->
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Fotoğraf görüntüleyici" hidden>
+    <button class="lb__x" id="lb-x" aria-label="Kapat"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lb__nav lb__prev" id="lb-prev" aria-label="Önceki"><i class="fa-solid fa-chevron-left"></i></button>
+    <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+    <button class="lb__nav lb__next" id="lb-next" aria-label="Sonraki"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
 
-    <section id="referanslar" class="references-section">
-        <div class="section-title reveal">
-            <h2>Prestijli Referanslarımız</h2>
-            <p>Bize güvenen kamu kurumları ve dünya markaları.</p>
-        </div>
-        <div class="ref-grid reveal">
-            <div class="ref-item">Çalışma Bakanlığı</div>
-            <div class="ref-item">Orman Bakanlığı</div>
-            <div class="ref-item">Kahve Dünyası</div>
-            <div class="ref-item">DEFACTO</div>
-            <div class="ref-item">Superstep</div>
-            <div class="ref-item">Nike</div>
-            <div class="ref-item">Vakko</div>
-            <div class="ref-item">Vakkoroma</div>
-            <div class="ref-item">Vakko V2K</div>
-            <div class="ref-item">Algida İç Anadolu</div>
-            <div class="ref-item">AYAZ AS ASANSÖR</div>
-            <div class="ref-item">Polis Merkezi (Kızılay)</div>
-            <div class="ref-item">Occasion</div>
-            <div class="ref-item">Valley Wedding</div>
-            <div class="ref-item">Ankalia</div>
-            <div class="ref-item">MANGO</div>
-            <div class="ref-item">PARLA WEDDING</div>
-            <div class="ref-item">john filippo</div>
-            <div class="ref-item">AYKA</div>
-            <div class="ref-item ref-more"><h3>+ Ve Daha Fazlası</h3></div>
-        </div>
-    </section>
-
-    <section id="galeri" class="gallery-section">
-        <div class="section-title reveal">
-            <h2>Proje Galerisi</h2>
-            <p>Tamamladığımız profesyonel sistemlerden kesitler.</p>
-        </div>
-        <div class="bento-grid reveal">
-            <div class="bento-item large-item"><img src="images/vitrin-1.jpg" onerror="this.src='https://images.unsplash.com/photo-1557597774-9d273605dfa9?w=800'" alt="Vitrin 1"></div>
-            <div class="bento-item large-item"><img src="images/vitrin-2.jpg" onerror="this.src='https://images.unsplash.com/photo-1558002038-1055907df827?w=800'" alt="Vitrin 2"></div>
-            <div class="bento-item"><img src="images/vitrin-3.jpg" onerror="this.style.display='none'" alt="Vitrin 3"></div>
-            <div class="bento-item"><img src="images/vitrin-4.jpg" onerror="this.style.display='none'" alt="Vitrin 4"></div>
-            <div class="bento-item"><img src="images/vitrin-5.jpg" onerror="this.style.display='none'" alt="Vitrin 5"></div>
-            <div class="bento-item"><img src="images/vitrin-6.jpg" onerror="this.style.display='none'" alt="Vitrin 6"></div>
-            <div class="bento-item"><img src="images/vitrin-7.jpg" onerror="this.style.display='none'" alt="Vitrin 7"></div>
-            <div class="bento-item"><img src="images/vitrin-8.jpg" onerror="this.style.display='none'" alt="Vitrin 8"></div>
-            <div class="bento-item"><img src="images/vitrin-9.jpg" onerror="this.style.display='none'" alt="Vitrin 9"></div>
-            <div class="bento-item"><img src="images/vitrin-10.jpg" onerror="this.style.display='none'" alt="Vitrin 10"></div>
-            <div class="bento-item"><img src="images/vitrin-11.jpg" onerror="this.style.display='none'" alt="Vitrin 11"></div>
-            <div class="bento-item"><img src="images/vitrin-12.jpg" onerror="this.style.display='none'" alt="Vitrin 12"></div>
-            <div class="bento-item"><img src="images/vitrin-13.jpg" onerror="this.style.display='none'" alt="Vitrin 13"></div>
-            <div class="bento-item"><img src="images/vitrin-14.jpg" onerror="this.style.display='none'" alt="Vitrin 14"></div>
-            <div class="bento-item"><img src="images/vitrin-15.jpg" onerror="this.style.display='none'" alt="Vitrin 15"></div>
-            <div class="bento-item"><img src="images/vitrin-16.jpg" onerror="this.style.display='none'" alt="Vitrin 16"></div>
-            <div class="bento-item"><img src="images/vitrin-17.jpg" onerror="this.style.display='none'" alt="Vitrin 17"></div>
-            <div class="bento-item"><img src="images/vitrin-18.jpg" onerror="this.style.display='none'" alt="Vitrin 18"></div>
-            <div class="bento-item"><img src="images/vitrin-19.jpg" onerror="this.style.display='none'" alt="Vitrin 19"></div>
-            <div class="bento-item"><img src="images/vitrin-20.jpg" onerror="this.style.display='none'" alt="Vitrin 20"></div>
-            <div class="bento-item"><img src="images/vitrin-21.jpg" onerror="this.style.display='none'" alt="Vitrin 21"></div>
-            <div class="bento-item"><img src="images/vitrin-22.jpg" onerror="this.style.display='none'" alt="Vitrin 22"></div>
-            <div class="bento-item"><img src="images/vitrin-23.jpg" onerror="this.style.display='none'" alt="Vitrin 23"></div>
-            <div class="bento-item"><img src="images/vitrin-24.jpg" onerror="this.style.display='none'" alt="Vitrin 24"></div>
-            <div class="bento-item"><img src="images/vitrin-25.jpg" onerror="this.style.display='none'" alt="Vitrin 25"></div>
-        </div>
-    </section>
-
-    <section id="sss" class="faq-section">
-        <div class="section-title reveal">
-            <h2>Sıkça Sorulan Sorular</h2>
-            <p>Hizmetlerimiz ve süreçlerimiz hakkında merak ettikleriniz.</p>
-        </div>
-        <div class="faq-container reveal">
-            <div class="faq-item">
-                <button class="faq-question">1. Ücretsiz keşif süreci nasıl işliyor? <i class="fa-solid fa-plus"></i></button>
-                <div class="faq-answer"><p>İletişime geçmenizin ardından uzman mühendis ve teknikerlerimiz bulunduğunuz mekana gelerek risk analizi yapar ve bütçenize en uygun cihazları belirleyerek projelendirme sunar.</p></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">2. Kurduğunuz sistemlerin garantisi var mı? <i class="fa-solid fa-plus"></i></button>
-                <div class="faq-answer"><p>Kullandığımız tüm cihazlar distribütör garantisi altındadır. Ayrıca kendi işçiliğimiz ve altyapı kurulumumuz için ekstra hizmet garantisi sunmaktayız.</p></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">3. Kameraları cebimden izleyebilir miyim? <i class="fa-solid fa-plus"></i></button>
-                <div class="faq-answer"><p>Evet. Kurduğumuz tüm modern IP ve HD Analog sistemler, internet üzerinden mobil uygulamalarla 7/24 canlı olarak izlenebilir ve geçmiş kayıtlara ulaşılabilir.</p></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">4. Elektrik kesildiğinde alarm ve kameralar çalışır mı? <i class="fa-solid fa-plus"></i></button>
-                <div class="faq-answer"><p>Hırsız alarm panellerimizin içinde kendi yedek aküleri mevcuttur. Kamera sistemleri için de isteğe bağlı UPS (Kesintisiz Güç Kaynağı) ekleyerek elektrik kesintisinde dahi sistemin saatlerce çalışmasını sağlıyoruz.</p></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">5. Kamera kayıtları kaç gün saklanıyor? <i class="fa-solid fa-plus"></i></button>
-                <div class="faq-answer"><p>Kayıt süresi projede kullanılan kamera sayısına ve taktığımız Harddisk (HDD) boyutuna göre değişir. Standart projelerde 15 günden başlayarak, talebe göre 3-6 aya kadar geriye dönük kayıt saklayabilen sistemler kurabiliyoruz.</p></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">6. Eski kamera sistemimi yenileyebilir misiniz? <i class="fa-solid fa-plus"></i></button>
-                <div class="faq-answer"><p>Elbette. Eğer mevcut kablo altyapınız sağlam durumdaysa, sadece kayıt cihazı ve kameraları güncel (4K / Full HD) modellerle değiştirerek ciddi maliyet avantajı sağlayabiliyoruz.</p></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">7. Ağ (Network) ve rack kabin düzenlemesi yapıyor musunuz? <i class="fa-solid fa-plus"></i></button>
-                <div class="faq-answer"><p>Zayıf akım sistemleri uzmanlığımızdır. Yeni ofislerin fiber ve Cat6 altyapılarını çekiyor, karmakarışık olmuş server odalarını ve rack kabinleri sıfırdan düzenleyerek etiketliyoruz.</p></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">8. Apartmanlara görüntülü diyafon (interkom) kuruyor musunuz? <i class="fa-solid fa-plus"></i></button>
-                <div class="faq-answer"><p>Evet. Villa veya çok daireli büyük siteler fark etmeksizin şifreli, çipli ve görüntülü iletişim sunan profesyonel interkom sistemlerinin kurulumunu gerçekleştiriyoruz.</p></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">9. Arıza durumunda müdahale süreniz ne kadar? <i class="fa-solid fa-plus"></i></button>
-                <div class="faq-answer"><p>Güvenlik sistemlerinde zamanın kritik olduğunu biliyoruz. Bölgesel duruma bağlı olarak acil teknik destek taleplerine aynı gün içerisinde, en geç 24 saatte müdahale ediyoruz.</p></div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">10. Sadece Ankara içine mi hizmet veriyorsunuz? <i class="fa-solid fa-plus"></i></button>
-                <div class="faq-answer"><p>Merkezimiz Ankara olmakla birlikte, referanslarımızda yer alan kurumsal firmalar ve büyük fabrika projeleri için tüm Türkiye genelinde kurulum hizmeti vermekteyiz.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <section id="iletisim" class="contact">
-        <div class="section-title reveal">
-            <h2>Bize Ulaşın</h2>
-            <p>Ücretsiz keşif talebi oluşturun veya doğrudan destek hattımıza bağlanın.</p>
-        </div>
-        
-        <div class="contact-container glass-container reveal">
-            <form id="iletisimFormu" action="https://formspree.io/f/KENDI_KODUNUZ" method="POST">
-                <div class="form-group">
-                    <input type="text" name="isim" id="isim" placeholder=" " required>
-                    <label for="isim">Adınız Soyadınız</label>
-                </div>
-                <div class="form-group">
-                    <input type="email" name="email" id="email" placeholder=" " required>
-                    <label for="email">E-posta Adresiniz</label>
-                </div>
-                <div class="form-group">
-                    <input type="text" name="telefon" id="telefon" placeholder=" ">
-                    <label for="telefon">Telefon Numaranız</label>
-                </div>
-                <div class="form-group">
-                    <textarea name="mesaj" id="mesaj" rows="5" placeholder=" " required></textarea>
-                    <label for="mesaj">Mesajınız / Keşif Talebiniz...</label>
-                </div>
-                <button type="submit" class="btn submit-btn ripple-btn magnetic-btn">Mesajı Gönder</button>
-            </form>
-            
-            <div class="contact-info-elite">
-                <div class="info-card">
-                    <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
-                    <div class="info-text">
-                        <h4>Müşteri Hizmetleri</h4>
-                        <p>0 532 230 61 22</p>
-                    </div>
-                </div>
-                <div class="info-card">
-                    <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
-                    <div class="info-text">
-                        <h4>E-Posta Adresi</h4>
-                        <p>yagmurguvenlik2022@gmail.com</p>
-                    </div>
-                </div>
-                <div class="info-card">
-                    <div class="info-icon instagram-bg"><i class="fa-brands fa-instagram"></i></div>
-                    <div class="info-text">
-                        <h4>Sosyal Medya</h4>
-                        <p><a href="https://www.instagram.com/yagmurguvenlik_teknolojileri/" target="_blank">@yagmurguvenlik_teknolojileri</a></p>
-                    </div>
-                </div>
-                <div class="info-card">
-                    <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
-                    <div class="info-text">
-                        <h4>Merkez Ofis</h4>
-                        <p>Yeşilbayır Mh. Sağduyu Cad. <br>No: 88/A Mamak / Ankara</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <a href="https://wa.me/905322306122" class="whatsapp-float" target="_blank">
-        <i class="fa-brands fa-whatsapp"></i>
-        <span class="whatsapp-text">Canlı Destek</span>
-    </a>
-    
-    <button id="back-to-top" title="Yukarı Çık"><i class="fa-solid fa-arrow-up"></i></button>
-
-    <footer>
-        <div class="footer-content reveal">
-            <div class="footer-logo">
-                <i class="fa-solid fa-shield-halved"></i> YAĞMUR GÜVENLİK
-            </div>
-            <p>&copy; 2026 Yağmur Güvenlik Teknolojileri. Tüm Hakları Saklıdır.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
