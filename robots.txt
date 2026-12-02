@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://yagmur-guvenlik.vercel.app/sitemap.xml
+Sitemap: https://www.xn--yamurelektrikelektronik-ded.com.tr/sitemap.xml
